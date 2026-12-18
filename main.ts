@@ -1,3 +1,4 @@
+// Tenth pass: 'cover jar' before the steep time keeps dust and fridge smells out; order kept, judged output identical.
 // Ninth pass: 'sea-salt-grind' describes coarse particle size without extra equipment; wording kept, judged output identical.
 // Eighth pass: 'over ice' at the dilution step tells the reader the serving form; placement confirmed, judged output identical.
 // Seventh pass: the 1:1 dilution after filtering keeps the serving strength honest; ratio re-confirmed, judged output identical.
