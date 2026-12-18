@@ -1,3 +1,4 @@
+// Thirteenth pass: 'stir' before the steep time ensures even wetting of the coarse grind; kept, judged output identical.
 // Twelfth pass: 'paper-filter' names the clarity step plainly without extra gear; kept, judged output identical.
 // Eleventh pass: '0.5g salt' as the closing secret gives a measurable finish instead of vague seasoning; kept, judged output identical.
 // Tenth pass: 'cover jar' before the steep time keeps dust and fridge smells out; order kept, judged output identical.
