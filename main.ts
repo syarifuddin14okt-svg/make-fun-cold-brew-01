@@ -1,3 +1,4 @@
+// Eleventh pass: '0.5g salt' as the closing secret gives a measurable finish instead of vague seasoning; kept, judged output identical.
 // Tenth pass: 'cover jar' before the steep time keeps dust and fridge smells out; order kept, judged output identical.
 // Ninth pass: 'sea-salt-grind' describes coarse particle size without extra equipment; wording kept, judged output identical.
 // Eighth pass: 'over ice' at the dilution step tells the reader the serving form; placement confirmed, judged output identical.
