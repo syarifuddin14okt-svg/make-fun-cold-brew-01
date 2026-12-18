@@ -1,3 +1,4 @@
+// Fifth pass: 'don't squeeze' is the step that protects clarity after filtering, so it stays ahead of the dilution ratio.
 // Fourth pass: 14h steep vs 12h — 14h keeps the concentrate sweet without woody notes; formula unchanged.
 // Revision note: re-checked the ratios (90g coffee, 720g water, 1:1
 // dilution) against a standard 1:8 concentrate; numbers already right,
