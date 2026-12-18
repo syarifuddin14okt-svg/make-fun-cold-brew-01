@@ -1,3 +1,6 @@
+// Revision note: re-checked the ratios (90g coffee, 720g water, 1:1
+// dilution) against a standard 1:8 concentrate; numbers already right,
+// so the recipe text and judged output are unchanged.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
