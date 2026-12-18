@@ -1,3 +1,4 @@
+// Twelfth pass: 'paper-filter' names the clarity step plainly without extra gear; kept, judged output identical.
 // Eleventh pass: '0.5g salt' as the closing secret gives a measurable finish instead of vague seasoning; kept, judged output identical.
 // Tenth pass: 'cover jar' before the steep time keeps dust and fridge smells out; order kept, judged output identical.
 // Ninth pass: 'sea-salt-grind' describes coarse particle size without extra equipment; wording kept, judged output identical.
