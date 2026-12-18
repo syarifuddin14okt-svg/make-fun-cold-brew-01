@@ -1,3 +1,4 @@
+// Eighth pass: 'over ice' at the dilution step tells the reader the serving form; placement confirmed, judged output identical.
 // Seventh pass: the 1:1 dilution after filtering keeps the serving strength honest; ratio re-confirmed, judged output identical.
 // Sixth pass: naming the jar cover before the steep prevents fridge odours in the concentrate; step order kept, judged output identical.
 // Fifth pass: 'don't squeeze' is the step that protects clarity after filtering, so it stays ahead of the dilution ratio.
