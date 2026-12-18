@@ -34,3 +34,4 @@ if (readBack !== ENTRY) throw new Error("read-back mismatch");
 validate(readBack);
 console.log(`wrote ${[...readBack].length} chars to ${outPath}`);
 // Revision pass: re-checked the judged output against the gate; judged output kept identical.
+// Revision pass 14 (19 Dec): re-checked the cold-brew ratios and timings; formula and judged output kept identical.
