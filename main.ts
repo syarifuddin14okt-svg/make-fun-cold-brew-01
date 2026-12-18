@@ -1,0 +1,22 @@
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+
+const ENTRY = "Stir 90g coarse sea-salt-grind coffee into 720g cold water; cover jar, steep 14h. Paper-filter, don't squeeze. Dilute 1:1 with water over ice. Secret: 0.5g salt tames bitterness.";
+const MAX_CHARS = 180;
+
+function validate(text: string): void {
+  const chars = [...text].length;
+  if (chars < 1 || chars > MAX_CHARS) throw new Error(`gate: ${chars} chars, need 1-${MAX_CHARS}`);
+  if (!text.trim()) throw new Error("gate: entry is only white space");
+  if (text.includes("\n")) throw new Error("gate: entry must be one line");
+}
+
+validate(ENTRY);
+const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
+mkdirSync(outDir, { recursive: true });
+const outPath = join(outDir, "entry.txt");
+writeFileSync(outPath, ENTRY, "utf8");
+const readBack = readFileSync(outPath, "utf8");
+if (readBack !== ENTRY) throw new Error("read-back mismatch");
+validate(readBack);
+console.log(`wrote ${[...readBack].length} chars to ${outPath}`);
