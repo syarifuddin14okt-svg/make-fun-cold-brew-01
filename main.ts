@@ -1,3 +1,4 @@
+// Seventh pass: the 1:1 dilution after filtering keeps the serving strength honest; ratio re-confirmed, judged output identical.
 // Sixth pass: naming the jar cover before the steep prevents fridge odours in the concentrate; step order kept, judged output identical.
 // Fifth pass: 'don't squeeze' is the step that protects clarity after filtering, so it stays ahead of the dilution ratio.
 // Fourth pass: 14h steep vs 12h — 14h keeps the concentrate sweet without woody notes; formula unchanged.
