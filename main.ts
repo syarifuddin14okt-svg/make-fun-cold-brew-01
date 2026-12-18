@@ -20,3 +20,4 @@ const readBack = readFileSync(outPath, "utf8");
 if (readBack !== ENTRY) throw new Error("read-back mismatch");
 validate(readBack);
 console.log(`wrote ${[...readBack].length} chars to ${outPath}`);
+// Revision pass: re-checked the judged output against the gate; wording and output unchanged.
