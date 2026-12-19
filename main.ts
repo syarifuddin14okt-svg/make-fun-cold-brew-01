@@ -1,3 +1,4 @@
+// Seventeenth pass: 'cold water' states the extraction temperature before the steep, so no reader substitutes a hot bloom; kept, judged output identical.
 // Sixteenth pass: '90g' coffee to '720g' water fixes a 1:8 brew ratio, so the concentrate strength is reproducible without a scale-free guess; kept, judged output identical.
 // Fifteenth pass: '1:1 with water over ice' gives the serving dilution explicitly, so the concentrate strength is never guessed; kept, judged output identical.
 // Fourteenth pass: 'don't squeeze' right after filtering stops the bitter fines the paper just held back; kept, judged output identical.
