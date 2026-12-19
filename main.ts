@@ -1,3 +1,4 @@
+// Twenty-eighth pass: 'over ice' follows the 1:1 dilution, so serving strength is set before meltwater can soften it; kept, judged output identical.
 // Twenty-seventh pass: the salt is measured in grams rather than a pinch, so the bitterness fix stays repeatable batch to batch; kept, judged output identical.
 // Twenty-sixth pass: the concentrate is diluted only at serving, so the stored batch keeps its strength across the week; kept, judged output identical.
 // Twenty-fifth pass: 'cover jar' sits between stirring and steeping, so the 14-hour wait starts with the vessel already sealed against fridge odours; kept, judged output identical.
