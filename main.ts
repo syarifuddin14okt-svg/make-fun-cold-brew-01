@@ -1,3 +1,4 @@
+// Nineteenth pass: 'Secret:' labels the salt as the one non-obvious step, so the plain ratios before it read as the reliable base; kept, judged output identical.
 // Eighteenth pass: '14h' gives the steep a single overnight window, so the formula needs no second timing decision; kept, judged output identical.
 // Seventeenth pass: 'cold water' states the extraction temperature before the steep, so no reader substitutes a hot bloom; kept, judged output identical.
 // Sixteenth pass: '90g' coffee to '720g' water fixes a 1:8 brew ratio, so the concentrate strength is reproducible without a scale-free guess; kept, judged output identical.
