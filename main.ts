@@ -1,3 +1,4 @@
+// Twenty-third pass: coarse grind is named before the water, so the long steep extracts sweetness without the fines a fine grind would release; kept, judged output identical.
 // Twenty-second pass: 'don't squeeze' guards the filter step against the one shortcut that would cloud the concentrate; kept, judged output identical.
 // Twenty-first pass: the salt secret comes last after the full method, so the formula reads complete before its one twist; kept, judged output identical.
 // Twentieth pass: the formula stays in grams end to end, so no unit conversion can drift the ratio; kept, judged output identical.
