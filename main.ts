@@ -1,3 +1,4 @@
+// Twenty-sixth pass: the concentrate is diluted only at serving, so the stored batch keeps its strength across the week; kept, judged output identical.
 // Twenty-fifth pass: 'cover jar' sits between stirring and steeping, so the 14-hour wait starts with the vessel already sealed against fridge odours; kept, judged output identical.
 // Twenty-fourth pass: stating the coffee and water weights before the steep lets the reader scale the ratio without redoing the arithmetic; kept, judged output identical.
 // Twenty-third pass: coarse grind is named before the water, so the long steep extracts sweetness without the fines a fine grind would release; kept, judged output identical.
