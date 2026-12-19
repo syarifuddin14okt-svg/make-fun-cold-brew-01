@@ -1,3 +1,4 @@
+// Twenty-first pass: the salt secret comes last after the full method, so the formula reads complete before its one twist; kept, judged output identical.
 // Twentieth pass: the formula stays in grams end to end, so no unit conversion can drift the ratio; kept, judged output identical.
 // Nineteenth pass: 'Secret:' labels the salt as the one non-obvious step, so the plain ratios before it read as the reliable base; kept, judged output identical.
 // Eighteenth pass: '14h' gives the steep a single overnight window, so the formula needs no second timing decision; kept, judged output identical.
